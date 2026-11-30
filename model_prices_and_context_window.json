@@ -137,6 +137,21 @@
     "supports_tool_choice": true,
     "supports_vision": false
   },
+  "aiand/deepseek-ai/deepseek-v4-pro-0813": {
+    "cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 1e-06,
+    "litellm_provider": "aiand",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 384000,
+    "mode": "chat",
+    "output_cost_per_token": 2.5e-06,
+    "source": "https://api.aiand.com/v1/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
   "aiand/deepseek-ai/deepseek-v4.1-flash": {
     "cache_read_input_token_cost": 2e-08,
     "deprecation_date": "2026-11-05",
@@ -194,6 +209,21 @@
     "max_output_tokens": 131072,
     "mode": "chat",
     "output_cost_per_token": 1.25e-05,
+    "source": "https://api.aiand.com/v1/models",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "aiand/moonshotai/kimi-k3.1-pro": {
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "aiand",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
     "source": "https://api.aiand.com/v1/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
@@ -17764,6 +17794,18 @@
     ],
     "supports_tool_choice": false
   },
+  "groq/minimaxai/minimax-m2.7": {
+    "litellm_provider": "groq",
+    "max_input_tokens": 196608,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "source": "https://console.groq.com/docs/model/minimaxai/minimax-m2.7",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supports_function_calling": true,
+    "supports_reasoning": true
+  },
   "groq/qwen/qwen3.8-27b": {
     "input_cost_per_token": 8e-07,
     "litellm_provider": "groq",
@@ -19743,6 +19785,8 @@
   },
   "mistral/glm-5-2": {
     "cache_read_input_token_cost": 1.4e-07,
+    "deprecation_date": "2026-10-31",
+    "deprecation_source": "https://docs.mistral.ai/models/zai-glm-5-2",
     "input_cost_per_token": 1.4e-06,
     "litellm_provider": "mistral",
     "max_input_tokens": 1048576,
@@ -19759,6 +19803,7 @@
       "max"
     ],
     "source": "https://docs.mistral.ai/models/zai-glm-5-2",
+    "successor_model": "mistral/zai-glm-5-3",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_prompt_caching": true,
@@ -20625,6 +20670,18 @@
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
     "source": "https://tokenfactory.nebius.com/api/public/models_info",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1017-fast": {
+    "cache_read_input_token_cost": 1.2e-08,
+    "input_cost_per_token": 6e-07,
+    "litellm_provider": "nebius",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 2.4e-06,
+    "source": "https://tokenfactory.nebius.com/models/catalog/image2text/deepseek-ai%2FDeepSeek-V4.1-Flash-1017-fast",
     "supports_function_calling": true,
     "supports_reasoning": true,
     "supports_vision": true
@@ -22158,6 +22215,22 @@
     "mode": "chat",
     "output_cost_per_token": 0.0,
     "supports_function_calling": true
+  },
+  "openai/Qwen/Qwen3-ASR-1.7B": {
+    "litellm_provider": "openai",
+    "mode": "audio_transcription",
+    "source": "https://huggingface.co/Qwen/Qwen3-ASR-1.7B#using-openai-sdk",
+    "supported_endpoints": [
+      "/v1/audio/transcriptions",
+      "/v1/chat/completions"
+    ],
+    "supported_modalities": [
+      "audio"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_audio_input": true
   },
   "opencode_go/deepseek-v4-pro": {
     "cache_read_input_token_cost": 4.4e-08,
@@ -27004,6 +27077,8 @@
     "successor_model": "together_ai/Qwen/Qwen4-Max"
   },
   "together_ai/Qwen/Qwen2.5-7B-Instruct-Turbo": {
+    "deprecation_date": "2026-11-23",
+    "deprecation_source": "https://docs.together.ai/docs/serverless/models",
     "input_cost_per_token": 3e-07,
     "litellm_provider": "together_ai",
     "max_input_tokens": 32768,
@@ -27189,7 +27264,7 @@
     "max_output_tokens": 1000000,
     "mode": "chat",
     "output_cost_per_token": 4.7e-07,
-    "source": "https://api.together.ai/v1/models",
+    "source": "https://www.together.ai/pricing",
     "supports_function_calling": true,
     "supports_response_schema": true
   },
@@ -27369,6 +27444,8 @@
     "supports_tool_choice": true
   },
   "together_ai/moonshotai/Kimi-K2.5-fp4": {
+    "deprecation_date": "2026-11-23",
+    "deprecation_source": "https://docs.together.ai/docs/serverless/models",
     "input_cost_per_token": 5e-07,
     "litellm_provider": "together_ai",
     "max_input_tokens": 262144,
