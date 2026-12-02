@@ -17862,6 +17862,7 @@
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
+    "supports_response_schema": true,
     "supports_vision": true
   },
   "huawei_maas/glm-5.2": {
@@ -19810,6 +19811,19 @@
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_tool_choice": true
+  },
+  "mistral/glm-5-latest": {
+    "cache_read_input_token_cost": 1.4e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "mistral",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://docs.mistral.ai/models/zai-glm-5-3",
+    "supports_assistant_prefill": true,
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_response_schema": true
   },
   "mistral/zai-glm-5": {
     "cache_read_input_token_cost": 1.4e-07,
@@ -22141,12 +22155,18 @@
   },
   "nvidia_nim/minimaxai/minimax-m3.1-flash": {
     "litellm_provider": "nvidia_nim",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 65536,
     "mode": "chat",
     "source": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash.md",
     "supported_endpoints": [
       "/v1/chat/completions"
     ],
-    "supports_function_calling": true
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_video_input": true,
+    "supports_vision": true
   },
   "nvidia_nim/moonshotai/kimi-k2.6": {
     "litellm_provider": "nvidia_nim",
@@ -26979,7 +26999,7 @@
   },
   "together_ai/MiniMaxAI/MiniMax-M3": {
     "cache_read_input_token_cost": 6e-08,
-    "deprecation_date": "2026-11-06",
+    "deprecation_date": "2026-11-07",
     "deprecation_source": "https://docs.together.ai/docs/deprecations",
     "input_cost_per_token": 3e-07,
     "litellm_provider": "together_ai",
@@ -27373,11 +27393,11 @@
     "cache_read_input_token_cost": 6e-09,
     "input_cost_per_token": 3e-07,
     "litellm_provider": "together_ai",
-    "max_input_tokens": 1048576,
+    "max_input_tokens": 1000000,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
-    "source": "https://api.together.ai/v1/models",
+    "source": "https://docs.together.ai/docs/serverless/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_response_schema": true,
@@ -27387,11 +27407,11 @@
     "cache_read_input_token_cost": 6e-09,
     "input_cost_per_token": 3e-07,
     "litellm_provider": "together_ai",
-    "max_input_tokens": 1048576,
+    "max_input_tokens": 1000000,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
-    "source": "https://api.together.ai/v1/models",
+    "source": "https://docs.together.ai/docs/serverless/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
@@ -27403,11 +27423,11 @@
     "cache_read_input_token_cost": 1.2e-08,
     "input_cost_per_token": 6e-07,
     "litellm_provider": "together_ai",
-    "max_input_tokens": 1048576,
+    "max_input_tokens": 1000000,
     "max_output_tokens": 1048576,
     "mode": "chat",
     "output_cost_per_token": 2.4e-06,
-    "source": "https://api.together.ai/v1/models",
+    "source": "https://docs.together.ai/docs/serverless/models",
     "supports_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
