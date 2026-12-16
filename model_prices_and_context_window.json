@@ -968,6 +968,38 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
+  "azure_ai/FW-Kimi-K3.1-Pro": {
+    "cache_read_input_token_cost": 2.5e-07,
+    "input_cost_per_token": 2.5e-06,
+    "litellm_provider": "azure_ai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 1.25e-05,
+    "reasoning_effort_levels": [
+      "none",
+      "minimal",
+      "low",
+      "medium",
+      "high",
+      "xhigh",
+      "max"
+    ],
+    "source": "https://prices.azure.com/api/retail/prices?$filter=serviceName%20eq%20'Foundry%20Models'%20and%20armRegionName%20eq%20'eastus'%20and%20priceType%20eq%20'Consumption'",
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_pdf_input": false,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "azure_ai/FW-MiniMax-M2.5": {
     "cache_read_input_token_cost": 3.3e-08,
     "deprecation_date": "2027-07-01",
@@ -1878,7 +1910,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/ap-northeast-1/qwen.qwen3-235b-a22b-2507-v1:0": {
     "input_cost_per_token": 2.7e-07,
@@ -2231,7 +2265,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/ap-south-1/qwen.qwen3-235b-a22b-2507-v1:0": {
     "input_cost_per_token": 2.6e-07,
@@ -2499,7 +2535,9 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/ap-southeast-2/qwen.qwen3-coder-next": {
     "input_cost_per_token": 5.2e-07,
@@ -2704,7 +2742,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/ap-southeast-3/qwen.qwen3-235b-a22b-2507-v1:0": {
     "input_cost_per_token": 2.3e-07,
@@ -2934,7 +2974,9 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/eu-central-1/qwen.qwen3-235b-a22b-2507-v1:0": {
     "input_cost_per_token": 2.9e-07,
@@ -3146,7 +3188,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/eu-north-1/qwen.qwen3-coder-next": {
     "input_cost_per_token": 6e-07,
@@ -3340,7 +3384,9 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/eu-south-1/qwen.qwen3-235b-a22b-2507-v1:0": {
     "input_cost_per_token": 2.9e-07,
@@ -3591,7 +3637,9 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/eu-west-1/qwen.qwen3-32b-v1:0": {
     "input_cost_per_token": 1.8e-07,
@@ -3864,7 +3912,9 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/eu-west-2/qwen.qwen3-235b-a22b-2507-v1:0": {
     "input_cost_per_token": 3.4e-07,
@@ -4092,7 +4142,9 @@
     "supports_system_messages": true,
     "supports_tool_choice": true,
     "supports_video_input": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/sa-east-1/deepseek.v3.2": {
     "input_cost_per_token": 7.4e-07,
@@ -4246,7 +4298,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/sa-east-1/qwen.qwen3-32b-v1:0": {
     "input_cost_per_token": 1.8e-07,
@@ -4496,7 +4550,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/us-east-1/qwen.qwen3-coder-next": {
     "input_cost_per_token": 5e-07,
@@ -4651,7 +4707,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/us-east-2/qwen.qwen3-coder-next": {
     "input_cost_per_token": 5e-07,
@@ -4846,7 +4904,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock/us-west-2/qwen.qwen3-coder-next": {
     "input_cost_per_token": 5e-07,
@@ -5052,7 +5112,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/ap-northeast-1/qwen.qwen3-235b-a22b-2507": {
     "input_cost_per_token": 2.7e-07,
@@ -5431,7 +5493,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/ap-south-1/qwen.qwen3-235b-a22b-2507": {
     "input_cost_per_token": 2.6e-07,
@@ -5810,7 +5874,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/ap-southeast-2/qwen.qwen3-235b-a22b-2507": {
     "input_cost_per_token": 2.266e-07,
@@ -6189,7 +6255,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/ap-southeast-3/qwen.qwen3-235b-a22b-2507": {
     "input_cost_per_token": 2.3e-07,
@@ -6811,7 +6879,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/eu-north-1/qwen.qwen3-coder-next": {
     "input_cost_per_token": 6e-07,
@@ -7542,7 +7612,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/eu-west-2/qwen.qwen3-235b-a22b-2507": {
     "input_cost_per_token": 3.4e-07,
@@ -7887,7 +7959,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/qwen.qwen3-235b-a22b-2507": {
     "input_cost_per_token": 2.2e-07,
@@ -8203,7 +8277,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "bedrock_mantle/sa-east-1/qwen.qwen3-235b-a22b-2507": {
     "input_cost_per_token": 2.64e-07,
@@ -10671,6 +10747,32 @@
     "supports_tool_choice": true,
     "supports_vision": true
   },
+  "databricks/databricks-deepseek-v4-1-flash-1214": {
+    "cache_creation_input_token_cost": 3e-07,
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "databricks",
+    "max_input_tokens": 1000000,
+    "max_output_tokens": 384000,
+    "metadata": {
+      "notes": "Databricks has not published a rate for DeepSeek V4.1 Flash (1214) yet, so the prices are DeepSeek's own peak rates for DeepSeek-V4.1-Flash-1214 ($0.30 input, $1.20 output, $0.006 cache hit per 1M tokens) until the Databricks pricing page lists the model. Cache writes are billed at the input rate, as on every Databricks row with no published cache write DBU."
+    },
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "supported_modalities": [
+      "text",
+      "image"
+    ],
+    "supported_output_modalities": [
+      "text"
+    ],
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "databricks/databricks-deepseek-v4-flash-0731": {
     "cache_creation_input_token_cost": 1.4e-07,
     "cache_read_input_token_cost": 2.8e-08,
@@ -12316,8 +12418,11 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
     "successor_model": "deepseek.v3.2",
     "supports_function_calling": false,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
-    "supports_tool_choice": false
+    "supports_tool_choice": false,
+    "supports_vision": false,
+    "token_count_framing": 0
   },
   "deepseek.v3-v1:0": {
     "deprecation_date": "2027-03-30",
@@ -18290,8 +18395,8 @@
   },
   "github_copilot/kimi-k3": {
     "cache_read_input_token_cost": 3e-07,
-    "deprecation_date": "2026-12-14",
-    "deprecation_source": "https://github.blog/changelog/2026-11-13-upcoming-deprecation-of-selected-github-copilot-models-in-december",
+    "deprecation_date": "2026-12-18",
+    "deprecation_source": "https://github.blog/changelog/2026-12-15-github-copilot-models-deprecated-on-december-14-2026",
     "input_cost_per_token": 3e-06,
     "litellm_provider": "github_copilot",
     "max_input_tokens": 917504,
@@ -18304,6 +18409,26 @@
     ],
     "supports_function_calling": true,
     "supports_parallel_function_calling": true,
+    "supports_response_schema": true,
+    "supports_vision": true
+  },
+  "github_copilot/kimi-k3.1-pro": {
+    "cache_creation_input_token_cost": 2e-06,
+    "cache_creation_input_token_cost_above_1hr": 4e-06,
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "github_copilot",
+    "max_input_tokens": 917504,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://raw.githubusercontent.com/github/docs/main/data/tables/copilot/models-and-pricing.yml",
+    "supported_endpoints": [
+      "/v1/chat/completions"
+    ],
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_vision": true
   },
@@ -21874,7 +21999,9 @@
     "supports_response_schema": true,
     "supports_system_messages": true,
     "supports_tool_choice": true,
-    "supports_vision": true
+    "supports_vision": true,
+    "token_count_framing": 22,
+    "token_count_tool_framing": 79
   },
   "moonshotai.kimi-k3": {
     "cache_creation_input_token_cost": 4.125e-06,
@@ -30939,8 +31066,11 @@
     "source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-deepseek-deepseek-r1.html",
     "successor_model": "us.deepseek.v3.2",
     "supports_function_calling": false,
+    "supports_pdf_input": true,
     "supports_reasoning": true,
-    "supports_tool_choice": false
+    "supports_tool_choice": false,
+    "supports_vision": false,
+    "token_count_framing": 0
   },
   "us.deepseek.v3.2": {
     "input_cost_per_token": 6.2e-07,
