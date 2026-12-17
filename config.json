@@ -183,6 +183,10 @@
     "kimi-k2.6": {
       "source": "moonshot/kimi-k2.6",
       "description": "Mirror official Moonshot Kimi K2.6 pricing from LiteLLM upstream"
+    },
+    "kimi-k3.1-pro": {
+      "source": "moonshot/kimi-k3.1-pro",
+      "description": "Mirror official Moonshot Kimi K3.1 Pro pricing from LiteLLM upstream"
     }
   },
   "custom_models": {
