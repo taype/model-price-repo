@@ -9195,6 +9195,8 @@
     "supports_vision": false
   },
   "crusoe/Qwen/Qwen3-235B-A22B-Instruct-2507": {
+    "deprecation_date": "2026-09-12",
+    "deprecation_source": "https://docs.crusoe.ai/serverless-inference/available-models",
     "input_cost_per_token": 3e-06,
     "litellm_provider": "crusoe",
     "max_input_tokens": 262144,
@@ -9205,6 +9207,21 @@
     "supports_parallel_function_calling": true,
     "supports_system_messages": true,
     "supports_tool_choice": true
+  },
+  "crusoe/Qwen/Qwen3.8-27B": {
+    "cache_read_input_token_cost": 1.5e-07,
+    "input_cost_per_token": 2.5e-07,
+    "litellm_provider": "crusoe",
+    "max_input_tokens": 262144,
+    "max_output_tokens": 262144,
+    "mode": "chat",
+    "output_cost_per_token": 2e-06,
+    "source": "https://www.crusoe.ai/cloud/pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
   },
   "crusoe/deepseek-ai/DeepSeek-R1-0528": {
     "input_cost_per_token": 3e-06,
@@ -9219,16 +9236,47 @@
     "supports_tool_choice": false
   },
   "crusoe/deepseek-ai/DeepSeek-V3-0324": {
+    "deprecation_date": "2026-09-12",
+    "deprecation_source": "https://docs.crusoe.ai/serverless-inference/available-models",
     "input_cost_per_token": 1.5e-06,
     "litellm_provider": "crusoe",
     "max_input_tokens": 163840,
     "max_output_tokens": 163840,
     "mode": "chat",
     "output_cost_per_token": 1.5e-06,
+    "successor_model": "crusoe/deepseek-ai/DeepSeek-V4.1-Flash",
     "supports_function_calling": true,
     "supports_parallel_function_calling": true,
     "supports_system_messages": true,
     "supports_tool_choice": true
+  },
+  "crusoe/deepseek-ai/DeepSeek-V4.1-Flash": {
+    "cache_read_input_token_cost": 7e-09,
+    "input_cost_per_token": 2.9e-07,
+    "litellm_provider": "crusoe",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.crusoe.ai/cloud/pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "crusoe/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "cache_read_input_token_cost": 7e-09,
+    "input_cost_per_token": 2.9e-07,
+    "litellm_provider": "crusoe",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://www.crusoe.ai/cloud/pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
   },
   "crusoe/moonshotai/Kimi-K2-Thinking": {
     "input_cost_per_token": 2.5e-06,
@@ -9241,6 +9289,51 @@
     "supports_reasoning": true,
     "supports_system_messages": true,
     "supports_tool_choice": false
+  },
+  "crusoe/zai-org/GLM-5.3": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "deprecation_date": "2026-12-24",
+    "deprecation_source": "https://docs.crusoe.ai/serverless-inference/available-models",
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "crusoe",
+    "max_input_tokens": 786432,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://www.crusoe.ai/cloud/pricing",
+    "successor_model": "crusoe/zai-org/GLM-5.4",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true
+  },
+  "crusoe/zai-org/GLM-5.3-Flash": {
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "crusoe",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 5e-07,
+    "source": "https://www.crusoe.ai/cloud/pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "crusoe/zai-org/GLM-5.4": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "crusoe",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://www.crusoe.ai/cloud/pricing",
+    "supports_function_calling": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
   },
   "dashscope/deepseek-v4-flash": {
     "cache_read_input_token_cost": 4e-08,
@@ -14975,13 +15068,13 @@
   "fal_ai/minimax/h3-max-turbo/reference-to-video": {
     "litellm_provider": "fal_ai",
     "metadata": {
-      "comment": "per second of generated video by resolution, $0.025 at 480p, $0.04 at 768p, and $0.08 at 1080p on the page, and fal billed 2.5 x-fal-billable-units for 5 seconds at 480P and 4.0 at 768P at the pricing API unit price $0.05 on 2026-12-11; output_cost_per_second is the default resolution 768p rate; reference tokens beyond the included 4,096 cost $0.024 per 1K and are not tracked"
+      "comment": "per second of generated video by resolution, $0.05 at 480p, $0.08 at 768p, and $0.16 at 1080p on the page as fetched 2026-12-17 and as fal billed 2 second calls on 2026-12-17, $0.10, $0.16, and $0.32 (ruling fal-ai-minimax-h3-max-turbo-reference-to-video-doubled-page-rate-billed); output_cost_per_second is the default resolution 768p rate; reference tokens beyond the included 4,096 cost $0.02 per 1K and are not tracked"
     },
     "mode": "video_generation",
-    "output_cost_per_second": 0.04,
-    "output_cost_per_second_1080p": 0.08,
-    "output_cost_per_second_480p": 0.025,
-    "output_cost_per_second_768p": 0.04,
+    "output_cost_per_second": 0.08,
+    "output_cost_per_second_1080p": 0.16,
+    "output_cost_per_second_480p": 0.05,
+    "output_cost_per_second_768p": 0.08,
     "source": "https://fal.ai/models/minimax/h3-max-turbo/reference-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -17032,6 +17125,26 @@
     "output_cost_per_token": 9e-07,
     "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "fireworks_ai/accounts/fireworks/routers/deepseek-v4p1-flash-1214-flex": {
+    "cache_read_input_token_cost": 1.5e-09,
+    "input_cost_per_token": 7.5e-08,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 393216,
+    "metadata": {
+      "comment": "at the rate Fireworks bills, 50% of Standard ($0.075 input, $0.0015 cached input, and $0.30 output per 1M), from the rated usage cost of three calls on 2026-12-17; the serverless models API and the pricing page list $0.075, $0.00, and $0.60 (ruling fireworks-ai-deepseek-v4p1-flash-1214-flex-add-billed-rate)"
+    },
+    "mode": "chat",
+    "output_cost_per_token": 3e-07,
+    "source": "https://docs.fireworks.ai/serverless/pricing.md",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
