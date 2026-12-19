@@ -4747,6 +4747,11 @@
     "supports_vision": false
   },
   "bedrock/us-gov-east-1/moonshotai.kimi-k3": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false,
+      "token_count_tokenizer": "kimi_k3"
+    },
     "cache_creation_input_token_cost": 4.95e-06,
     "cache_creation_input_token_cost_flex": 2.475e-06,
     "cache_creation_input_token_cost_priority": 8.6625e-06,
@@ -4781,6 +4786,11 @@
     "token_count_tokenizer": "kimi_k3"
   },
   "bedrock/us-gov-west-1/moonshotai.kimi-k3": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false,
+      "token_count_tokenizer": "kimi_k3"
+    },
     "cache_creation_input_token_cost": 4.95e-06,
     "cache_creation_input_token_cost_flex": 2.475e-06,
     "cache_creation_input_token_cost_priority": 8.6625e-06,
@@ -10857,18 +10867,20 @@
     "supports_vision": true
   },
   "databricks/databricks-deepseek-v4-1-flash-1214": {
-    "cache_creation_input_token_cost": 3e-07,
-    "cache_read_input_token_cost": 6e-09,
-    "input_cost_per_token": 3e-07,
+    "cache_creation_input_token_cost": 2.4997e-07,
+    "cache_read_input_token_cost": 4.97e-09,
+    "input_cost_per_token": 2.4997e-07,
+    "input_dbu_cost_per_token": 3.571e-06,
     "litellm_provider": "databricks",
     "max_input_tokens": 1000000,
     "max_output_tokens": 384000,
     "metadata": {
-      "notes": "Databricks has not published a rate for DeepSeek V4.1 Flash (1214) yet, so the prices are DeepSeek's own peak rates for DeepSeek-V4.1-Flash-1214 ($0.30 input, $1.20 output, $0.006 cache hit per 1M tokens) until the Databricks pricing page lists the model. Cache writes are billed at the input rate, as on every Databricks row with no published cache write DBU."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
     },
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "output_cost_per_token": 1.00002e-06,
+    "output_dbu_cost_per_token": 1.4286e-05,
+    "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
     "supported_modalities": [
       "text",
       "image"
@@ -10883,18 +10895,20 @@
     "supports_vision": true
   },
   "databricks/databricks-deepseek-v4-1-flash-1214-fast": {
-    "cache_creation_input_token_cost": 3e-07,
-    "cache_read_input_token_cost": 6e-09,
-    "input_cost_per_token": 3e-07,
+    "cache_creation_input_token_cost": 5.0001e-07,
+    "cache_read_input_token_cost": 1.001e-08,
+    "input_cost_per_token": 5.0001e-07,
+    "input_dbu_cost_per_token": 7.143e-06,
     "litellm_provider": "databricks",
     "max_input_tokens": 1048576,
     "max_output_tokens": 384000,
     "metadata": {
-      "notes": "Databricks has not published a rate for DeepSeek V4.1 Flash 1214 Fast yet, so the prices are those of databricks/databricks-deepseek-v4-1-flash-1214, which are DeepSeek's own peak rates for DeepSeek-V4.1-Flash-1214 ($0.30 input, $1.20 output, $0.006 cache hit per 1M tokens), until the Databricks pricing page lists the endpoint. Databricks charges twice the regular rate for the 1017 Fast endpoint, so the published 1214 Fast rate may be higher. Cache writes are billed at the input rate, as on every Databricks row with no published cache write DBU."
+      "notes": "Costs per token are the published Global DBU rates times $0.070 per DBU. The '*_dbu_cost_per_token' fields are provided for reference; cost calculation reads the dollar '*_cost_per_token' fields."
     },
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
-    "source": "https://api-docs.deepseek.com/quick_start/pricing",
+    "output_cost_per_token": 1.99997e-06,
+    "output_dbu_cost_per_token": 2.8571e-05,
+    "source": "https://www.databricks.com/product/pricing/foundation-model-serving",
     "supported_modalities": [
       "text",
       "image"
@@ -18694,6 +18708,11 @@
     "supports_tool_choice": true
   },
   "global.moonshotai.kimi-k3": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false,
+      "token_count_tokenizer": "kimi_k3"
+    },
     "cache_creation_input_token_cost": 3.75e-06,
     "cache_creation_input_token_cost_flex": 1.875e-06,
     "cache_creation_input_token_cost_priority": 6.5625e-06,
@@ -18726,6 +18745,10 @@
     "token_count_tokenizer": "kimi_k3"
   },
   "global.moonshotai.kimi-k3.1": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false
+    },
     "cache_creation_input_token_cost": 5e-06,
     "cache_creation_input_token_cost_flex": 2.5e-06,
     "cache_creation_input_token_cost_priority": 8.75e-06,
@@ -19709,6 +19732,11 @@
     "supports_tool_choice": true
   },
   "in.moonshotai.kimi-k3": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false,
+      "token_count_tokenizer": "kimi_k3"
+    },
     "cache_creation_input_token_cost": 4.125e-06,
     "cache_creation_input_token_cost_flex": 2.0625e-06,
     "cache_creation_input_token_cost_priority": 7.21875e-06,
@@ -19741,6 +19769,10 @@
     "token_count_tokenizer": "kimi_k3"
   },
   "in.moonshotai.kimi-k3.1": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false
+    },
     "cache_creation_input_token_cost": 5.5e-06,
     "cache_creation_input_token_cost_flex": 2.75e-06,
     "cache_creation_input_token_cost_priority": 9.625e-06,
@@ -22219,6 +22251,11 @@
     "token_count_tool_framing": 79
   },
   "moonshotai.kimi-k3": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false,
+      "token_count_tokenizer": "kimi_k3"
+    },
     "cache_creation_input_token_cost": 4.125e-06,
     "cache_creation_input_token_cost_flex": 2.0625e-06,
     "cache_creation_input_token_cost_priority": 7.21875e-06,
@@ -22251,6 +22288,10 @@
     "token_count_tokenizer": "kimi_k3"
   },
   "moonshotai.kimi-k3.1": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false
+    },
     "cache_creation_input_token_cost": 5.5e-06,
     "cache_creation_input_token_cost_flex": 2.75e-06,
     "cache_creation_input_token_cost_priority": 9.625e-06,
@@ -25378,6 +25419,9 @@
   },
   "qwen.qwen3-235b-a22b-2507-v1:0": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "bedrock_provider_config": {
+      "invoke_takes_openai_chat_body": true
+    },
     "input_cost_per_token": 2.2e-07,
     "input_cost_per_token_batches": 1.1e-07,
     "input_cost_per_token_flex": 1.1e-07,
@@ -25398,6 +25442,10 @@
   },
   "qwen.qwen3-32b-v1:0": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "bedrock_provider_config": {
+      "invoke_takes_openai_chat_body": true,
+      "supports_logit_bias": false
+    },
     "input_cost_per_token": 1.5e-07,
     "input_cost_per_token_batches": 7.5e-08,
     "input_cost_per_token_flex": 7.5e-08,
@@ -25419,6 +25467,10 @@
   },
   "qwen.qwen3-coder-30b-a3b-v1:0": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "bedrock_provider_config": {
+      "invoke_takes_openai_chat_body": true,
+      "supports_logit_bias": false
+    },
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-lifecycle-legacy.html",
     "input_cost_per_token": 1.5e-07,
@@ -25443,6 +25495,10 @@
   },
   "qwen.qwen3-coder-480b-a35b-v1:0": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "bedrock_provider_config": {
+      "invoke_takes_openai_chat_body": true,
+      "supports_logit_bias": false
+    },
     "deprecation_date": "2027-03-30",
     "deprecation_source": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-qwen-qwen3-coder-480b-a35b-instruct.html",
     "input_cost_per_token": 4.5e-07,
@@ -25465,6 +25521,9 @@
   },
   "qwen.qwen3-coder-next": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "bedrock_provider_config": {
+      "invoke_takes_openai_chat_body": true
+    },
     "input_cost_per_token": 5e-07,
     "input_cost_per_token_batches": 2.5e-07,
     "input_cost_per_token_flex": 2.5e-07,
@@ -25487,6 +25546,9 @@
   },
   "qwen.qwen3-next-80b-a3b": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "bedrock_provider_config": {
+      "invoke_takes_openai_chat_body": true
+    },
     "input_cost_per_token": 1.4e-07,
     "input_cost_per_token_flex": 7e-08,
     "input_cost_per_token_priority": 2.6e-07,
@@ -25507,6 +25569,9 @@
   },
   "qwen.qwen3-vl-235b-a22b": {
     "bedrock_invoke_takes_openai_chat_body": true,
+    "bedrock_provider_config": {
+      "invoke_takes_openai_chat_body": true
+    },
     "input_cost_per_token": 5.3e-07,
     "input_cost_per_token_batches": 2.6e-07,
     "input_cost_per_token_flex": 2.6e-07,
@@ -31484,6 +31549,11 @@
     "supports_vision": false
   },
   "us.moonshotai.kimi-k3": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false,
+      "token_count_tokenizer": "kimi_k3"
+    },
     "cache_creation_input_token_cost": 4.125e-06,
     "cache_creation_input_token_cost_flex": 2.0625e-06,
     "cache_creation_input_token_cost_priority": 7.21875e-06,
@@ -31516,6 +31586,10 @@
     "token_count_tokenizer": "kimi_k3"
   },
   "us.moonshotai.kimi-k3.1": {
+    "bedrock_provider_config": {
+      "supports_converse_cache_point": false,
+      "supports_regex_lookaround": false
+    },
     "cache_creation_input_token_cost": 5.5e-06,
     "cache_creation_input_token_cost_flex": 2.75e-06,
     "cache_creation_input_token_cost_priority": 9.625e-06,
@@ -32428,6 +32502,20 @@
     "supports_reasoning": true,
     "supports_vision": true
   },
+  "wandb/Qwen/Qwen4-35B-A3B": {
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 6e-08,
+    "litellm_provider": "wandb",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 3.6e-07,
+    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
   "wandb/deepseek-ai/DeepSeek-V3.1": {
     "cache_read_input_token_cost": 2e-07,
     "deprecation_date": "2027-01-11",
@@ -32521,6 +32609,21 @@
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
     "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "wandb/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "cache_read_input_token_cost": 3e-09,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "wandb",
+    "max_input_tokens": 1049000,
+    "max_output_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 6e-07,
+    "source": "https://www.coreweave.com/products/coreweave-forge/serverless-inference",
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_vision": true
