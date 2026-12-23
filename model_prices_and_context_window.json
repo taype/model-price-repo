@@ -9823,14 +9823,14 @@
     "supports_reasoning": true
   },
   "coralbricks/deepseek-v4.1-flash": {
-    "cache_creation_input_token_cost": 9e-08,
-    "cache_read_input_token_cost": 0.0,
-    "input_cost_per_token": 1e-08,
+    "cache_creation_input_token_cost": 1.9e-07,
+    "cache_read_input_token_cost": 8e-09,
+    "input_cost_per_token": 1.9e-07,
     "litellm_provider": "coralbricks",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
+    "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
+    "output_cost_per_token": 6e-07,
     "source": "https://www.coralbricks.ai/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -9846,14 +9846,14 @@
     "supports_vision": true
   },
   "coralbricks/deepseek-v4.1-flash-fast": {
-    "cache_creation_input_token_cost": 9e-08,
-    "cache_read_input_token_cost": 0.0,
-    "input_cost_per_token": 1e-08,
+    "cache_creation_input_token_cost": 3.25e-07,
+    "cache_read_input_token_cost": 6.5e-09,
+    "input_cost_per_token": 3.25e-07,
     "litellm_provider": "coralbricks",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
+    "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
+    "output_cost_per_token": 1.3e-06,
     "source": "https://www.coralbricks.ai/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -9869,14 +9869,14 @@
     "supports_vision": true
   },
   "coralbricks/deepseek-v4.1-flash-fast-fp4": {
-    "cache_creation_input_token_cost": 9e-08,
-    "cache_read_input_token_cost": 0.0,
-    "input_cost_per_token": 1e-08,
+    "cache_creation_input_token_cost": 3.25e-07,
+    "cache_read_input_token_cost": 6.5e-09,
+    "input_cost_per_token": 3.25e-07,
     "litellm_provider": "coralbricks",
     "max_input_tokens": 1048576,
-    "max_output_tokens": 1048576,
+    "max_output_tokens": 393216,
     "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
+    "output_cost_per_token": 1.3e-06,
     "source": "https://www.coralbricks.ai/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -9894,6 +9894,8 @@
   "coralbricks/glm-5.3": {
     "cache_creation_input_token_cost": 1.68e-06,
     "cache_read_input_token_cost": 0.0,
+    "deprecation_date": "2026-10-18",
+    "deprecation_source": "https://www.coralbricks.ai/docs",
     "input_cost_per_token": 1.12e-06,
     "litellm_provider": "coralbricks",
     "max_input_tokens": 1048576,
@@ -9901,6 +9903,7 @@
     "mode": "chat",
     "output_cost_per_token": 4.4e-06,
     "source": "https://www.coralbricks.ai/pricing",
+    "successor_model": "coralbricks/deepseek-v4.1-flash-fast",
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
@@ -9917,6 +9920,8 @@
   "coralbricks/glm-5.3-fast": {
     "cache_creation_input_token_cost": 1.68e-06,
     "cache_read_input_token_cost": 0.0,
+    "deprecation_date": "2026-10-18",
+    "deprecation_source": "https://www.coralbricks.ai/docs",
     "input_cost_per_token": 1.12e-06,
     "litellm_provider": "coralbricks",
     "max_input_tokens": 1048576,
@@ -9924,6 +9929,7 @@
     "mode": "chat",
     "output_cost_per_token": 4.4e-06,
     "source": "https://www.coralbricks.ai/pricing",
+    "successor_model": "coralbricks/deepseek-v4.1-flash-fast",
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
@@ -9940,6 +9946,8 @@
   "coralbricks/glm-5.3-fp4": {
     "cache_creation_input_token_cost": 1.68e-06,
     "cache_read_input_token_cost": 0.0,
+    "deprecation_date": "2026-10-18",
+    "deprecation_source": "https://www.coralbricks.ai/docs",
     "input_cost_per_token": 1.12e-06,
     "litellm_provider": "coralbricks",
     "max_input_tokens": 1048576,
@@ -9947,6 +9955,7 @@
     "mode": "chat",
     "output_cost_per_token": 4.4e-06,
     "source": "https://www.coralbricks.ai/pricing",
+    "successor_model": "coralbricks/deepseek-v4.1-flash-fast",
     "supported_endpoints": [
       "/v1/chat/completions",
       "/v1/responses",
@@ -23060,8 +23069,8 @@
     "supports_vision": true
   },
   "mistral/zai-glm-5-4": {
-    "cache_read_input_token_cost": 1.4e-07,
-    "cache_read_input_token_cost_batches": 7e-08,
+    "cache_read_input_token_cost": 1.8e-07,
+    "cache_read_input_token_cost_batches": 9e-08,
     "input_cost_per_token": 1.4e-06,
     "input_cost_per_token_batches": 7e-07,
     "litellm_provider": "mistral",
@@ -25492,6 +25501,174 @@
     "litellm_provider": "nvidia_nim",
     "source": "https://integrate.api.nvidia.com/v1/models"
   },
+  "oathbreaker/oathbreaker-deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 5e-08,
+    "input_cost_per_token": 4e-07,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 524288,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-abliterated",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "oathbreaker/oathbreaker-deepseek-v4.1-flash-1214": {
+    "cache_read_input_token_cost": 5e-08,
+    "input_cost_per_token": 4e-07,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 524288,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/models/deepseek-v4-1-flash-1214-abliterated",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "oathbreaker/oathbreaker-deepseek-v4.1-flash-fast": {
+    "cache_read_input_token_cost": 5e-08,
+    "input_cost_per_token": 5e-07,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 524288,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 1.5e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/docs",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "oathbreaker/oathbreaker-glm-5.3": {
+    "cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 3e-06,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 4e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/docs",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": false
+  },
+  "oathbreaker/oathbreaker-glm-5.3-flash": {
+    "cache_read_input_token_cost": 5e-08,
+    "input_cost_per_token": 4e-07,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "oathbreaker/oathbreaker-kimi-k3.1-pro": {
+    "cache_read_input_token_cost": 4.5e-07,
+    "input_cost_per_token": 4.5e-06,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 524288,
+    "max_output_tokens": 24576,
+    "mode": "chat",
+    "output_cost_per_token": 7e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/models/kimi-k3-1-pro-abliterated",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "oathbreaker/oathbreaker-qwen4-35b-a3b": {
+    "cache_read_input_token_cost": 2e-08,
+    "input_cost_per_token": 1.6e-07,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 524288,
+    "max_output_tokens": 24576,
+    "mode": "chat",
+    "output_cost_per_token": 4.8e-07,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/models/qwen4-35b-a3b-abliterated",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "ollama/deepseek-coder-v2-base": {
     "input_cost_per_token": 0.0,
     "litellm_provider": "ollama",
@@ -25537,6 +25714,248 @@
     "output_cost_per_token": 0.0,
     "supports_function_calling": true
   },
+  "ollama/deepseek-v4-pro": {
+    "cache_read_input_token_cost": 4.4e-08,
+    "input_cost_per_token": 1.32e-06,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://ollama.com/library/deepseek-v4-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_tool_choice": false
+  },
+  "ollama/deepseek-v4-pro:cloud": {
+    "cache_read_input_token_cost": 4.4e-08,
+    "input_cost_per_token": 1.32e-06,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://ollama.com/library/deepseek-v4-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_tool_choice": false
+  },
+  "ollama/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://ollama.com/library/deepseek-v4.1-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama/deepseek-v4.1-flash:cloud": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://ollama.com/library/deepseek-v4.1-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama/glm-5.3-flash": {
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 5e-07,
+    "source": "https://ollama.com/library/glm-5.3-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama/glm-5.3-flash:cloud": {
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 5e-07,
+    "source": "https://ollama.com/library/glm-5.3-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama/glm-5.4": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://ollama.com/library/glm-5.4",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama/glm-5.4:cloud": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://ollama.com/library/glm-5.4",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama/kimi-k3.1-pro": {
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://ollama.com/library/kimi-k3.1-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama/kimi-k3.1-pro:cloud": {
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "ollama",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://ollama.com/library/kimi-k3.1-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
   "ollama/qwen3-coder:480b-cloud": {
     "input_cost_per_token": 0.0,
     "litellm_provider": "ollama",
@@ -25545,6 +25964,248 @@
     "mode": "chat",
     "output_cost_per_token": 0.0,
     "supports_function_calling": true
+  },
+  "ollama_chat/deepseek-v4-pro": {
+    "cache_read_input_token_cost": 4.4e-08,
+    "input_cost_per_token": 1.32e-06,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://ollama.com/library/deepseek-v4-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_tool_choice": false
+  },
+  "ollama_chat/deepseek-v4-pro:cloud": {
+    "cache_read_input_token_cost": 4.4e-08,
+    "input_cost_per_token": 1.32e-06,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 2.2e-08,
+      "input_cost_per_token": 6.6e-07,
+      "output_cost_per_token": 1.98e-06,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 3.96e-06,
+    "source": "https://ollama.com/library/deepseek-v4-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": false,
+    "supports_tool_choice": false
+  },
+  "ollama_chat/deepseek-v4.1-flash": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://ollama.com/library/deepseek-v4.1-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama_chat/deepseek-v4.1-flash:cloud": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "off_peak_pricing": {
+      "cache_read_input_token_cost": 3e-09,
+      "input_cost_per_token": 1.5e-07,
+      "output_cost_per_token": 6e-07,
+      "windows": [
+        {
+          "hours_utc": [
+            "00:00-12:00",
+            "18:00-00:00"
+          ],
+          "weekdays": [
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "hours_utc": "00:00-00:00",
+          "weekdays": [
+            6,
+            7
+          ]
+        }
+      ]
+    },
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://ollama.com/library/deepseek-v4.1-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama_chat/glm-5.3-flash": {
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 5e-07,
+    "source": "https://ollama.com/library/glm-5.3-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama_chat/glm-5.3-flash:cloud": {
+    "cache_read_input_token_cost": 3e-08,
+    "input_cost_per_token": 1.5e-07,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 5e-07,
+    "source": "https://ollama.com/library/glm-5.3-flash",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama_chat/glm-5.4": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://ollama.com/library/glm-5.4",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama_chat/glm-5.4:cloud": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://ollama.com/library/glm-5.4",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama_chat/kimi-k3.1-pro": {
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://ollama.com/library/kimi-k3.1-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
+  "ollama_chat/kimi-k3.1-pro:cloud": {
+    "cache_read_input_token_cost": 2e-07,
+    "input_cost_per_token": 2e-06,
+    "litellm_provider": "ollama_chat",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1e-05,
+    "source": "https://ollama.com/library/kimi-k3.1-pro",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
   },
   "openai/Qwen/Qwen3-ASR-1.7B": {
     "litellm_provider": "openai",
