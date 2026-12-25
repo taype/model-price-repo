@@ -14217,7 +14217,7 @@
     "mode": "search"
   },
   "empiriolabs/deepseek-v4-1-flash-1017": {
-    "cache_read_input_token_cost": 2e-08,
+    "cache_read_input_token_cost": 6e-09,
     "input_cost_per_token": 2e-07,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 1000000,
@@ -16296,6 +16296,9 @@
     "output_cost_per_second_2k": 0.16,
     "output_cost_per_second_480p": 0.025,
     "output_cost_per_second_768p": 0.04,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max-turbo/extend-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16318,6 +16321,9 @@
     "output_cost_per_second_1080p": 0.08,
     "output_cost_per_second_480p": 0.025,
     "output_cost_per_second_768p": 0.04,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max-turbo/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16340,6 +16346,9 @@
     "output_cost_per_second_1080p": 0.16,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max-turbo/reference-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16362,6 +16371,9 @@
     "output_cost_per_second_1080p": 0.08,
     "output_cost_per_second_480p": 0.025,
     "output_cost_per_second_768p": 0.04,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max-turbo/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16383,6 +16395,9 @@
     "output_cost_per_second_1080p": 0.16,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/camera-controls",
     "supported_endpoints": [
       "/v1/videos"
@@ -16406,6 +16421,9 @@
     "output_cost_per_second_2k": 0.32,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/extend-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16428,6 +16446,9 @@
     "output_cost_per_second_1080p": 0.16,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/image-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16450,6 +16471,9 @@
     "output_cost_per_second_1080p": 0.16,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/image-to-video/loop",
     "supported_endpoints": [
       "/v1/videos"
@@ -16471,6 +16495,9 @@
     "output_cost_per_second": 0.06,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.06,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/insert-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16516,6 +16543,9 @@
     "output_cost_per_second_1080p": 0.16,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/reference-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16662,6 +16692,9 @@
     "output_cost_per_second_1080p": 0.16,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/text-to-video",
     "supported_endpoints": [
       "/v1/videos"
@@ -16683,6 +16716,9 @@
     "output_cost_per_second_1080p": 0.16,
     "output_cost_per_second_480p": 0.05,
     "output_cost_per_second_768p": 0.08,
+    "provider_specific_entry": {
+      "fal_ai_supports_fractional_duration": true
+    },
     "source": "https://fal.ai/models/minimax/h3-max/text-to-video/loop",
     "supported_endpoints": [
       "/v1/videos"
@@ -17419,6 +17455,25 @@
     "supports_response_schema": true,
     "supports_tool_choice": true,
     "supports_vision": false
+  },
+  "fireworks_ai/accounts/fireworks/models/glm-5p4": {
+    "cache_read_input_token_cost": 2.6e-07,
+    "cache_read_input_token_cost_priority": 3.25e-07,
+    "input_cost_per_token": 1.4e-06,
+    "input_cost_per_token_priority": 1.75e-06,
+    "litellm_provider": "fireworks_ai",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 128000,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "output_cost_per_token_priority": 5.5e-06,
+    "source": "https://api.fireworks.ai/v1/serverless/models?format=nested",
+    "supports_function_calling": true,
+    "supports_mid_conversation_system": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
   },
   "fireworks_ai/accounts/fireworks/models/kimi-k2-instruct": {
     "input_cost_per_token": 6e-07,
@@ -21288,13 +21343,13 @@
     "supports_vision": false
   },
   "inferenceapis/deepseek-ai/DeepSeek-V4-Pro": {
-    "cache_read_input_token_cost": 1.7e-07,
-    "input_cost_per_token": 1.72e-06,
+    "cache_read_input_token_cost": 1.3e-07,
+    "input_cost_per_token": 1.7e-06,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 5.15e-06,
+    "output_cost_per_token": 3.4e-06,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -21309,13 +21364,13 @@
     "supports_vision": false
   },
   "inferenceapis/deepseek-ai/DeepSeek-V4-Pro-0813": {
-    "cache_read_input_token_cost": 1.7e-07,
-    "input_cost_per_token": 1.72e-06,
+    "cache_read_input_token_cost": 1.3e-07,
+    "input_cost_per_token": 1.7e-06,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 5.15e-06,
+    "output_cost_per_token": 3.4e-06,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -21330,13 +21385,13 @@
     "supports_vision": false
   },
   "inferenceapis/deepseek-ai/DeepSeek-V4.1-Flash": {
-    "cache_read_input_token_cost": 1e-08,
-    "input_cost_per_token": 4e-07,
+    "cache_read_input_token_cost": 4e-09,
+    "input_cost_per_token": 1.3e-07,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 1.6e-06,
+    "output_cost_per_token": 3.9e-07,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -21348,7 +21403,7 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": false
+    "supports_vision": true
   },
   "inferenceapis/deepseek-chat": {
     "cache_read_input_token_cost": 4e-08,
@@ -21372,13 +21427,13 @@
     "supports_vision": false
   },
   "inferenceapis/deepseek-flash": {
-    "cache_read_input_token_cost": 1e-08,
-    "input_cost_per_token": 4e-07,
+    "cache_read_input_token_cost": 4e-09,
+    "input_cost_per_token": 1.3e-07,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 1.6e-06,
+    "output_cost_per_token": 3.9e-07,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -21390,7 +21445,7 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": false
+    "supports_vision": true
   },
   "inferenceapis/deepseek-reasoner": {
     "cache_read_input_token_cost": 4e-08,
@@ -21456,13 +21511,13 @@
     "supports_vision": false
   },
   "inferenceapis/deepseek-v4-pro": {
-    "cache_read_input_token_cost": 1.7e-07,
-    "input_cost_per_token": 1.72e-06,
+    "cache_read_input_token_cost": 1.3e-07,
+    "input_cost_per_token": 1.7e-06,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 5.15e-06,
+    "output_cost_per_token": 3.4e-06,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -21477,13 +21532,13 @@
     "supports_vision": false
   },
   "inferenceapis/deepseek-v4.1-flash": {
-    "cache_read_input_token_cost": 1e-08,
-    "input_cost_per_token": 4e-07,
+    "cache_read_input_token_cost": 4e-09,
+    "input_cost_per_token": 1.3e-07,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048576,
     "max_output_tokens": 1048576,
     "mode": "chat",
-    "output_cost_per_token": 1.6e-06,
+    "output_cost_per_token": 3.9e-07,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -21495,16 +21550,16 @@
     "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_tool_choice": true,
-    "supports_vision": false
+    "supports_vision": true
   },
   "inferenceapis/glm-5.3": {
     "cache_read_input_token_cost": 3.4e-07,
-    "input_cost_per_token": 1.82e-06,
+    "input_cost_per_token": 1.64e-06,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048575,
     "max_output_tokens": 1048575,
     "mode": "chat",
-    "output_cost_per_token": 5.72e-06,
+    "output_cost_per_token": 5.15e-06,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -21703,12 +21758,12 @@
   },
   "inferenceapis/zai-org/GLM-5.3": {
     "cache_read_input_token_cost": 3.4e-07,
-    "input_cost_per_token": 1.82e-06,
+    "input_cost_per_token": 1.64e-06,
     "litellm_provider": "inferenceapis",
     "max_input_tokens": 1048575,
     "max_output_tokens": 1048575,
     "mode": "chat",
-    "output_cost_per_token": 5.72e-06,
+    "output_cost_per_token": 5.15e-06,
     "source": "https://inferenceapis.com/pricing",
     "supported_endpoints": [
       "/v1/chat/completions",
@@ -23118,26 +23173,6 @@
     "output_cost_per_token": 1.2e-06,
     "output_cost_per_token_batches": 6e-07,
     "source": "https://docs.mistral.ai/models/deepseek-v4-flash-1017",
-    "supports_assistant_prefill": true,
-    "supports_function_calling": true,
-    "supports_prompt_caching": true,
-    "supports_reasoning": true,
-    "supports_response_schema": true,
-    "supports_tool_choice": true,
-    "supports_vision": true
-  },
-  "mistral/deepseek-v4-1-flash-1214": {
-    "cache_read_input_token_cost": 7e-09,
-    "cache_read_input_token_cost_batches": 3.5e-09,
-    "input_cost_per_token": 3e-07,
-    "input_cost_per_token_batches": 1.5e-07,
-    "litellm_provider": "mistral",
-    "max_input_tokens": 1048576,
-    "max_output_tokens": 131072,
-    "mode": "chat",
-    "output_cost_per_token": 1.2e-06,
-    "output_cost_per_token_batches": 6e-07,
-    "source": "https://docs.mistral.ai/resources/release-notes/2026-12-22-deepseek-v4-1-flash-1214-release",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_prompt_caching": true,
@@ -25894,6 +25929,30 @@
       "max"
     ],
     "source": "https://oathbreaker.ai/models/glm-5-3-flash-abliterated",
+    "supports_adaptive_thinking": true,
+    "supports_function_calling": true,
+    "supports_legacy_thinking": true,
+    "supports_output_config": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
+  "oathbreaker/oathbreaker-glm-5.4": {
+    "cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 3e-06,
+    "litellm_provider": "oathbreaker",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 32768,
+    "mode": "chat",
+    "output_cost_per_token": 4e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
+    "source": "https://oathbreaker.ai/models/glm-5-4-abliterated",
     "supports_adaptive_thinking": true,
     "supports_function_calling": true,
     "supports_legacy_thinking": true,
