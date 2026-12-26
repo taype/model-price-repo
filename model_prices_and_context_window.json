@@ -14483,6 +14483,7 @@
     "supports_system_messages": true
   },
   "empiriolabs/glm-5-2": {
+    "cache_read_input_token_cost": 2.6e-07,
     "input_cost_per_token": 1.4e-06,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 1048576,
@@ -14496,6 +14497,7 @@
     },
     "source": "https://empiriolabs.ai/models/glm-5-2",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_system_messages": true,
@@ -14565,6 +14567,7 @@
     "supports_web_search": true
   },
   "empiriolabs/glm-5-3-flash": {
+    "cache_read_input_token_cost": 6.75e-08,
     "input_cost_per_token": 7.5e-08,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 1048576,
@@ -14578,6 +14581,7 @@
     },
     "source": "https://empiriolabs.ai/models/glm-5-3-flash",
     "supports_function_calling": true,
+    "supports_prompt_caching": true,
     "supports_reasoning": true,
     "supports_response_schema": true,
     "supports_system_messages": true,
@@ -14623,7 +14627,7 @@
     "supports_vision": true
   },
   "empiriolabs/kimi-k2-7-code": {
-    "cache_read_input_token_cost": 2.2e-07,
+    "cache_read_input_token_cost": 1.9e-07,
     "input_cost_per_token": 9.5e-07,
     "litellm_provider": "empiriolabs",
     "max_input_tokens": 262144,
@@ -14631,9 +14635,9 @@
     "mode": "chat",
     "output_cost_per_token": 4e-06,
     "search_context_cost_per_query": {
-      "search_context_size_high": 0.015,
-      "search_context_size_low": 0.015,
-      "search_context_size_medium": 0.015
+      "search_context_size_high": 0.013,
+      "search_context_size_low": 0.013,
+      "search_context_size_medium": 0.013
     },
     "source": "https://empiriolabs.ai/models/kimi-k2-7-code",
     "supports_function_calling": true,
@@ -22964,6 +22968,22 @@
     "supports_tool_choice": true,
     "supports_vision": false
   },
+  "lyceum/z-ai/glm-5.4": {
+    "cache_read_input_token_cost": 3e-07,
+    "input_cost_per_token": 1.4e-06,
+    "litellm_provider": "lyceum",
+    "max_input_tokens": 1048576,
+    "max_output_tokens": 131072,
+    "mode": "chat",
+    "output_cost_per_token": 4.4e-06,
+    "source": "https://lyceum.technology/models/",
+    "supports_function_calling": true,
+    "supports_parallel_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_tool_choice": true,
+    "supports_vision": true
+  },
   "minimax-m2.7": {
     "cache_creation_input_token_cost": 3.75e-07,
     "cache_read_input_token_cost": 6e-08,
@@ -23409,12 +23429,19 @@
     "mode": "chat",
     "output_cost_per_token": 4.4e-06,
     "output_cost_per_token_batches": 2.2e-06,
+    "reasoning_effort_levels": [
+      "low",
+      "high",
+      "max"
+    ],
     "source": "https://docs.mistral.ai/models/zai-glm-5-3",
     "supports_assistant_prefill": true,
     "supports_function_calling": true,
     "supports_logprobs": true,
     "supports_prompt_caching": true,
-    "supports_response_schema": true
+    "supports_reasoning": true,
+    "supports_response_schema": true,
+    "supports_tool_choice": true
   },
   "mistral/glm-5-latest-short": {
     "alias_of": "mistral/zai-glm-5-3"
@@ -26024,7 +26051,7 @@
     "cache_read_input_token_cost": 5e-08,
     "input_cost_per_token": 4e-07,
     "litellm_provider": "oathbreaker",
-    "max_input_tokens": 524288,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 32768,
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
@@ -26048,7 +26075,7 @@
     "cache_read_input_token_cost": 5e-08,
     "input_cost_per_token": 4e-07,
     "litellm_provider": "oathbreaker",
-    "max_input_tokens": 524288,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 32768,
     "mode": "chat",
     "output_cost_per_token": 1.2e-06,
@@ -26072,7 +26099,7 @@
     "cache_read_input_token_cost": 5e-08,
     "input_cost_per_token": 5e-07,
     "litellm_provider": "oathbreaker",
-    "max_input_tokens": 524288,
+    "max_input_tokens": 1048576,
     "max_output_tokens": 32768,
     "mode": "chat",
     "output_cost_per_token": 1.5e-06,
