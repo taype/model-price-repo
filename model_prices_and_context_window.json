@@ -27389,6 +27389,7 @@
     "output_cost_per_token": 1.2e-06,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
@@ -27469,6 +27470,7 @@
     "output_cost_per_token": 4.4e-06,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
@@ -27547,6 +27549,7 @@
     "output_cost_per_token": 4.4e-06,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
@@ -27574,6 +27577,9 @@
     "mode": "chat",
     "output_cost_per_token": 1.5e-05,
     "reasoning_effort_levels": [
+      "low",
+      "medium",
+      "high",
       "max"
     ],
     "source": "https://opencode.ai/inference/go/v1/models",
@@ -27602,6 +27608,7 @@
     "output_cost_per_token": 1e-05,
     "reasoning_effort_levels": [
       "low",
+      "medium",
       "high",
       "max"
     ],
