@@ -24536,6 +24536,19 @@
     ],
     "token_count_tool_framing": 93
   },
+  "nebius/deepseek-ai/DeepSeek-V4.1-Flash-1214": {
+    "cache_read_input_token_cost": 6e-09,
+    "input_cost_per_token": 3e-07,
+    "litellm_provider": "nebius",
+    "max_input_tokens": 1048576,
+    "mode": "chat",
+    "output_cost_per_token": 1.2e-06,
+    "source": "https://tokenfactory.nebius.com/api/public/models_info",
+    "supports_function_calling": true,
+    "supports_prompt_caching": true,
+    "supports_reasoning": true,
+    "supports_vision": true
+  },
   "nebius/moonshotai/Kimi-K2.6": {
     "cache_read_input_token_cost": 1.6e-07,
     "input_cost_per_token": 9.5e-07,
